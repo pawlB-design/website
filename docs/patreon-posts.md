@@ -5,6 +5,7 @@ Use the sync script to change decisions; do not edit this generated table.
 
 | Date | Post | Decision | Website state | Reason |
 | --- | --- | --- | --- | --- |
+| 2026-11-28 | [Geste 0.3 is here!](https://www.patreon.com/Pawl_Boracchi/posts/geste-0-3-is-176609794) | mirror | [Mirrored locally](../content/blog/geste-0-3-is-here-176609794/index.md) | Requested by site owner to mirror this Patreon article. |
 | 2026-10-30 | [Ømen Tide Beta 0.8: updated Dodge and new Scenario!](https://www.patreon.com/Pawl_Boracchi/posts/omen-tide-beta-0-173843406) | review | Not mirrored |  |
 | 2026-10-29 | [Omen Tide zombie mode UPDATE! -Celebrate Halloween with us](https://www.patreon.com/Pawl_Boracchi/posts/omen-tide-zombie-173753761) | review | Not mirrored |  |
 | 2026-10-14 | [GrimForge Joins Ømen Tide for a New Set of Miniature Heads + FREE DOWNLOAD](https://www.patreon.com/Pawl_Boracchi/posts/grimforge-joins-172341024) | review | Not mirrored |  |

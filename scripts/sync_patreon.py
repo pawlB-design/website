@@ -6,7 +6,7 @@ closed. Existing files are updated only if their previous import hash matches.
 import argparse
 from datetime import datetime, timezone
 from hashlib import sha256
-from html import escape
+from html import escape, unescape
 from io import BytesIO
 import json
 from pathlib import Path
@@ -95,6 +95,16 @@ def safe_link(url):
     if urlsplit(url).scheme not in ('https', 'http', 'mailto'):
         raise ValueError('Unsupported link: ' + url)
     return escape(url, quote=True)
+
+
+def meta_description(content):
+    first_paragraph = re.search(r'<p>(.*?)</p>', content, flags=re.DOTALL)
+    source = first_paragraph.group(1) if first_paragraph else content
+    text = unescape(re.sub(r'<[^>]+>', ' ', source))
+    text = ' '.join(text.split())
+    if len(text) <= 160:
+        return text
+    return text[:157].rsplit(' ', 1)[0].rstrip('.,;:') + '…'
 
 
 class Renderer:
@@ -254,7 +264,7 @@ def main():
                 body = renderer.render()
                 image_order = (a.get('post_metadata') or {}).get('image_order') or []
                 cover = '/images/blog/' + pid + '/' + str(image_order[0]) + '.jpg' if image_order else next(iter(renderer.images), '')
-                fields = {'title': entry.get('title_override') or a['title'], 'date': a['published_at'], 'updated': a.get('edited_at') or a['published_at']}
+                fields = {'title': entry.get('title_override') or a['title'], 'description': meta_description(body), 'date': a['published_at'], 'updated': a.get('edited_at') or a['published_at']}
                 text = '+++\n' + ''.join(k + ' = ' + json.dumps(v, ensure_ascii=False) + '\n' for k, v in fields.items())
                 text += '[extra]\npatreon_id = ' + json.dumps(pid) + '\npatreon_url = ' + json.dumps(a['url']) + '\ncover = ' + json.dumps(cover) + '\n+++\n\n' + body
                 file_hash = digest(text)

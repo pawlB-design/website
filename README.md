@@ -13,8 +13,9 @@ plain CSS, with Markdown as the source for pages and posts.
 
 - The homepage introduces the author and highlights the games.
 - The Games section is populated from `content/games/`; each game has its own
-  page. Geste uses the supplied cover image as the background for its card and
-  detail page (`static/images/geste-cover.jpeg`).
+  page. Geste and Ømen Tide use their supplied artwork as the background for
+  their cards and detail pages (`static/images/geste-cover.jpeg` and
+  `static/images/omen-tide-cover.png`).
 - The blog contains imported Patreon posts and their local media. See the sync
   guide and inventory before changing imports; preserve post IDs, slugs, source
   timestamps, editorial decisions, and hash safeguards.
