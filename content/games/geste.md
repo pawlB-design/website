@@ -1,7 +1,7 @@
 +++
 title = "Geste"
 weight = 2
-description = "Warbands, epic duels, and mounted combat."
+description = "Live the ultimate Knight fantasy. Will they write songs about you?"
 [extra]
 label = "Tabletop game"
 +++

@@ -1,7 +1,7 @@
 +++
 title = "Ømen Tide"
 weight = 1
-description = "A miniature skirmish game of maritime horror. Command three miniatures and use playing cards for combat and movement."
+description = "Lovecraftian skirmish with seashells and poker cards"
 [extra]
 label = "Skirmish wargame"
 +++
