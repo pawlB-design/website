@@ -78,3 +78,22 @@
 
 @media(prefers-reduced-motion:reduce){.omen-gallery-toggle{display:none}.omen-motion-hint{display:none}.omen-reduced-motion-hint{display:inline}}
 @media(prefers-reduced-motion:no-preference){.omen-reduced-motion-hint{display:none}}
+
+/* Compact, responsive Ømen Tide composition */
+.game-page-omen{padding-inline:clamp(1rem,4vw,3rem)}
+.game-page-omen .prose{max-width:1180px;margin-inline:auto}
+.omen-hero-copy{max-width:none;padding-top:1rem;padding-bottom:clamp(1.5rem,3vw,2.5rem)}
+.omen-hero-image{margin:0 0 clamp(1.4rem,3vw,2.4rem);max-height:clamp(260px,48vw,560px)}
+.omen-hero-image img{width:100%;height:clamp(260px,48vw,560px);object-fit:cover;object-position:center 55%}
+.omen-subtitle{margin-bottom:.65rem}
+.omen-hero-copy>p{max-width:72ch}
+.omen-section{padding-block:clamp(1.8rem,4vw,3.2rem)}
+.omen-feature-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem}
+.omen-feature-grid article:last-child:nth-child(odd){grid-column:1/-1}
+.omen-gallery-section{margin-top:1.2rem}
+.omen-webzine{margin-inline:auto}
+.omen-webzine-cover a{display:block;transform:translateY(0) rotate(0);transition:transform .4s ease,filter .4s ease}
+.omen-webzine-cover a:hover,.omen-webzine-cover a:focus-visible{transform:translateY(-7px) rotate(-1deg);filter:drop-shadow(0 18px 22px rgba(0,0,0,.4))}
+.omen-webzine-cover img{box-shadow:0 12px 30px rgba(0,0,0,.25)}
+@media(max-width:700px){.game-page-omen{padding-inline:1rem}.omen-brand h1{font-size:clamp(3rem,13vw,5rem)}.omen-hero-image img{object-position:center 50%}.omen-feature-grid{grid-template-columns:1fr}.omen-feature-grid article:last-child:nth-child(odd){grid-column:auto}.omen-gallery-group figure{height:min(68vw,300px)}.omen-webzine{padding-inline:1rem}}
+@media(prefers-reduced-motion:reduce){.omen-webzine-cover a{transition:none}}

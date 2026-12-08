@@ -7,6 +7,9 @@ label = "Skirmish wargame"
 +++
 
 <div class="omen-hero-copy">
+  <figure class="omen-hero-image">
+    {{ static_image(path="images/omen-tide/hero-dsc07210.jpg", alt="A close view of Ømen Tide miniatures on a battle table", loading="eager") }}
+  </figure>
   <h2 class="omen-subtitle">A Miniature Skirmish Game of Maritime Horror</h2>
   <p>Ømen Tide is a small-scale skirmish game set on an island gripped by religious obsession and cosmic horror. Each player commands three miniatures, using a standard deck of playing cards for both combat and movement. It's designed for quick, tactical games that leave plenty of room for characterful warbands, unusual conversions, and your own interpretation of this unsettling world.</p>
   <p>No dice required. Just a standard deck of playing cards, a handful of miniatures, and a little faith.</p>
@@ -16,10 +19,6 @@ label = "Skirmish wargame"
   </div>
   <p class="omen-facts">2 players <span>·</span> 3 models per player <span>·</span> 30–45 minutes <span>·</span> Miniature-agnostic</p>
 </div>
-
-<figure class="omen-hero-image">
-  {{ static_image(path="images/omen-tide/hero-dsc07210.jpg", alt="A close view of Ømen Tide miniatures on a battle table", loading="eager") }}
-</figure>
 
 <section class="omen-section omen-story" id="setting">
   <p class="eyebrow">The island of Labe Derya</p>
@@ -62,20 +61,15 @@ label = "Skirmish wargame"
   <p>Ømen Tide is miniature-agnostic. Use your existing collection, convert your favourite models, or create something entirely new.</p>
   <p>The suggested scale is 28–32 mm, but the most important thing is bringing your own vision of this strange, decaying world to the table.</p>
   <p class="omen-callout">Your miniatures. Your conversions. Your interpretation of the Deep.</p>
-</section>
-
-<section class="omen-section" id="gallery">
   <p class="eyebrow">From the workbench to the battlefield</p>
-  <h2>Nightmarish Visions</h2>
   <p>A closer look at the warbands, battlefields, and strange inhabitants of Labe Derya.</p>
-  <div class="omen-gallery" aria-label="Ømen Tide miniatures and game photographs">
+  <div class="omen-gallery omen-gallery-section" id="gallery" aria-label="Ømen Tide miniatures and game photographs">
     <button class="omen-gallery-toggle" type="button" aria-pressed="false">Pause gallery</button>
     <div class="omen-gallery-viewport">
       <div class="omen-gallery-track">
         <div class="omen-gallery-group">
           <figure>{{ static_image(path="images/omen-tide/gallery-01-shore.jpg", alt="Ømen Tide devotees gathered on a rocky shoreline") }}</figure>
           <figure>{{ static_image(path="images/omen-tide/gallery-02-battle-report.jpeg", alt="A battle report scene on a dark, muddy battlefield") }}</figure>
-          <figure>{{ static_image(path="images/omen-tide/gallery-03-battle-report.jpeg", alt="Miniatures face off among ruined terrain") }}</figure>
           <figure>{{ static_image(path="images/omen-tide/gallery-04-warband.jpg", alt="A painted Ømen Tide warband on a dimly lit table") }}</figure>
           <figure>{{ static_image(path="images/omen-tide/gallery-05-heed-the-call.JPG", alt="Community made devotees answering the call") }}</figure>
           <figure>{{ static_image(path="images/omen-tide/gallery-06-pearls.jpg", alt="Close-up of unusual shell covered miniatures") }}</figure>
@@ -83,7 +77,6 @@ label = "Skirmish wargame"
         <div class="omen-gallery-group" aria-hidden="true">
           <figure>{{ static_image(path="images/omen-tide/gallery-01-shore.jpg", alt="") }}</figure>
           <figure>{{ static_image(path="images/omen-tide/gallery-02-battle-report.jpeg", alt="") }}</figure>
-          <figure>{{ static_image(path="images/omen-tide/gallery-03-battle-report.jpeg", alt="") }}</figure>
           <figure>{{ static_image(path="images/omen-tide/gallery-04-warband.jpg", alt="") }}</figure>
           <figure>{{ static_image(path="images/omen-tide/gallery-05-heed-the-call.JPG", alt="") }}</figure>
           <figure>{{ static_image(path="images/omen-tide/gallery-06-pearls.jpg", alt="") }}</figure>
@@ -99,12 +92,14 @@ label = "Skirmish wargame"
   <h2>Washed Ashore</h2>
   <div class="omen-webzine-layout">
     <figure class="omen-webzine-cover">
-      {{ static_image(path="images/omen-tide/washed-ashore-cover.png", alt="Washed Ashore, an Ømen Tide webzine, volume one cover") }}
+      <a href="https://www.patreon.com/Pawl_Boracchi/posts/washed-ashore-1-139381167" aria-label="Read the Washed Ashore launch article on Patreon">
+        {{ static_image(path="images/omen-tide/washed-ashore-cover.png", alt="Washed Ashore, an Ømen Tide webzine, volume one cover") }}
+      </a>
     </figure>
     <div>
       <p class="omen-webzine-subtitle"><em>The world of Ømen Tide, beyond the rulebook.</em></p>
       <p>Want to explore Ømen Tide a little further? <em>Washed Ashore</em> is our webzine, featuring community warbands, hobby projects, artwork, and stories from the shores of the game. Take a look at what other players have been building, find inspiration for your next warband, and discover more about the strange world surrounding the Leviathan.</p>
-      <a class="button" href="https://drive.google.com/drive/folders/1jED_KKn0HCyJNrGZshDYol_ikRnHwO8F?usp=sharing">Read Washed Ashore</a>
+      <a class="button" href="https://www.patreon.com/Pawl_Boracchi/posts/washed-ashore-1-139381167">Read Washed Ashore</a>
     </div>
   </div>
 </section>
