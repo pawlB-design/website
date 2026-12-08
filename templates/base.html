@@ -26,6 +26,7 @@
   <meta name="twitter:description" content="{{ seo_description | escape }}">
   {% if page is defined and page.extra.cover %}<meta name="twitter:image" content="{{ get_url(path=page.extra.cover) }}">{% endif %}
   {% if page is defined and page.date %}<meta property="article:published_time" content="{{ page.date }}">{% if page.updated %}<meta property="article:modified_time" content="{{ page.updated }}">{% endif %}{% endif %}
+  {% block head_extra %}{% endblock %}
   <link rel="stylesheet" href="{{ get_url(path='site.css', cachebust=true) }}">
   <link rel="alternate" type="application/rss+xml" title="Pawl Boracchi — Blog" href="{{ get_url(path='blog/rss.xml') }}">
 </head>
@@ -41,5 +42,6 @@
   </header>
   <main id="main">{% block content %}{% endblock %}</main>
   <footer class="wrap"><span>Pawl Boracchi</span><a href="{{ config.extra.patreon_url }}">Follow on Patreon</a></footer>
+  {% block scripts_extra %}{% endblock %}
 </body>
 </html>

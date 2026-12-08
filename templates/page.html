@@ -1,3 +1,19 @@
 {% extends 'base.html' %}
 {% block title %}{{ page.title }} — {{ config.title }}{% endblock %}
-{% block content %}<article class="wrap article{% if page.slug == 'geste' %} game-page-geste{% elif page.slug == 'omen-tide' %} game-page-omen{% endif %}"{% if page.slug == 'geste' %} style="--geste-bg: url('{{ get_url(path='images/geste-cover.jpeg') }}')"{% elif page.slug == 'omen-tide' %} style="--omen-bg: url('{{ get_url(path='images/omen-tide-cover.png') }}')"{% endif %}><a href="{{ get_url(path='@/games/_index.md') }}">All games</a><h1>{{ page.title }}</h1><div class="prose">{{ page.content | safe }}</div></article>{% endblock %}
+{% block head_extra %}{% if page.slug == 'omen-tide' %}<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Grenze+Gotisch:wght@400;500;600;700&display=swap" rel="stylesheet">{% endif %}{% endblock %}
+{% block content %}<article class="wrap article{% if page.slug == 'geste' %} game-page-geste{% elif page.slug == 'omen-tide' %} game-page-omen{% endif %}"{% if page.slug == 'geste' %} style="--geste-bg: url('{{ get_url(path='images/geste-cover.jpeg') }}')"{% elif page.slug == 'omen-tide' %} style="--omen-bg: url('{{ get_url(path='images/omen-tide-cover.png') }}')"{% endif %}><a class="article-back" href="{{ get_url(path='@/games/_index.md') }}">All games</a>{% if page.slug == 'omen-tide' %}<div class="omen-brand"><h1>{{ page.title }}</h1><img class="omen-logo" src="{{ get_url(path='images/omen-tide/omen-tide-logo.png') }}" alt="Ømen Tide eye and wave emblem"></div>{% else %}<h1>{{ page.title }}</h1>{% endif %}<div class="prose">{{ page.content | safe }}</div></article>{% endblock %}
+{% block scripts_extra %}{% if page.slug == 'omen-tide' %}<script>
+document.querySelectorAll('.omen-gallery').forEach((gallery) => {
+  const button = gallery.querySelector('.omen-gallery-toggle');
+  const viewport = gallery.querySelector('.omen-gallery-viewport');
+  button.addEventListener('click', () => {
+    const paused = gallery.classList.toggle('is-paused');
+    button.setAttribute('aria-pressed', String(paused));
+    button.textContent = paused ? 'Resume gallery' : 'Pause gallery';
+  });
+  viewport.addEventListener('keydown', (event) => {
+    if (event.key === 'ArrowRight') viewport.scrollBy({ left: 260 });
+    if (event.key === 'ArrowLeft') viewport.scrollBy({ left: -260 });
+  });
+});
+</script>{% endif %}{% endblock %}
